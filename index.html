@@ -425,18 +425,18 @@
 
 /* seminar */
 #nzjk section.seminar{background:#fff;}
-#nzjk .sm4{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:980px;margin:8px auto 0;border-top:1px solid var(--plum);}
-#nzjk .sm4 li{position:relative;padding:34px 34px 34px 0;border-bottom:1px solid var(--line);}
-#nzjk .sm4 li:nth-child(even){padding:34px 0 34px 34px;border-left:1px solid var(--line);}
+#nzjk .sm4{display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:980px;margin:8px auto 0;border-top:1px solid var(--plum);}
+#nzjk .sm4 li{position:relative;padding:34px 26px;border-bottom:1px solid var(--line);}
+#nzjk .sm4 li:first-child{padding-left:0;}#nzjk .sm4 li:last-child{padding-right:0;}#nzjk .sm4 li+li{border-left:1px solid var(--line);}
 #nzjk .sm-no{display:block;font-family:"Noto Serif JP",serif;font-size:30px;line-height:1;color:var(--rose);margin-bottom:14px;}
-#nzjk .sm4 h3{font-family:"Noto Serif JP",serif;font-weight:600;color:var(--plum);font-size:23px;line-height:1.55;letter-spacing:.06em;margin:0 0 12px;}
+#nzjk .sm4 h3{font-family:"Noto Serif JP",serif;font-weight:600;color:var(--plum);font-size:21px;line-height:1.55;letter-spacing:.06em;margin:0 0 12px;}
 #nzjk .sm-sub{font-size:13px;font-weight:700;color:var(--rose);line-height:1.7;margin:0 0 8px;}
 #nzjk .sm-meta{display:inline-block;font-size:12px;color:var(--sub);border:1px solid var(--line);background:#fff;border-radius:999px;padding:2px 12px;margin:0 0 12px;}
 #nzjk .sm-tx{font-size:14px;line-height:1.9;color:var(--ink);margin:0;}
 #nzjk .sm-note{text-align:center;font-size:13px;color:var(--sub);margin:28px 0 0;}
 @media (max-width:767px){
 #nzjk .sm4{grid-template-columns:1fr;}
-#nzjk .sm4 li,#nzjk .sm4 li:nth-child(even){padding:26px 0;border-left:none;}
+#nzjk .sm4 li,#nzjk .sm4 li+li,#nzjk .sm4 li:first-child,#nzjk .sm4 li:last-child{padding:26px 0;border-left:none;}
 #nzjk .sm4 h3{font-size:20px;}
 #nzjk .sm-note{text-align:left;}
 }
@@ -537,7 +537,6 @@
         <li><span class="sm-no">01</span><h3>女性活躍で、<br>会社はもっと強くなる。</h3><p class="sm-sub">女性活躍を経営に活かす、中小企業のための入門セミナー</p><p class="sm-meta">経営者・管理職｜60〜90分</p><p class="sm-tx">制度対応で終わらせず、新しい商品・サービスや生産性向上につなげる考え方を、中小企業の事例とともにお伝えします。</p></li>
         <li><span class="sm-no">02</span><h3>“あったらいいな”を、<br>売れる商品に。</h3><p class="sm-sub">女性の視点で新しい価値を生む 共創型イノベーション・ワークショップ</p><p class="sm-meta">社員（女性社員中心〜男女混成）｜半日〜2回</p><p class="sm-tx">自社の強みや今ある商品を起点に、対話しながらアイデアを出し合い、形にする案まで絞り込みます。</p></li>
         <li><span class="sm-no">03</span><h3>育休は、<br>仕事を変えるチャンス。</h3><p class="sm-sub">誰かが休んでも回る職場へ　業務の見える化×DX・AI活用ワークショップ</p><p class="sm-meta">管理職・チーム｜半日</p><p class="sm-tx">産休・育休や介護を想定して業務を棚卸しし、特定の人にしかできない仕事を見える化。標準化やDX・AIで減らす優先順位を決めます。</p></li>
-        <li><span class="sm-no">04</span><h3>社長と社員の<br>本音会議</h3><p class="sm-sub">経営層と女性リーダーで描く会社の未来　心理的安全性とエンゲージメントを高める対話会</p><p class="sm-meta">経営層＋社員｜90分〜</p><p class="sm-tx">役職をこえて本音を出し合い、会社の未来像とやってみたいことを共有します。ファシリテーションは私たちが担当します。</p></li>
       </ol>
       <p class="sm-note">オンライン開催や、自治体・支援機関主催のセミナーへの登壇もお受けしています。</p>
       <div class="stp-cta"><a class="btn" href="https://nozomi-consulting.com/#section-21">セミナー・研修のご相談はこちら</a></div>
