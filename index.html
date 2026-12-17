@@ -247,9 +247,21 @@
 #nzjk .pf .nm{font-family:"Noto Serif JP",serif;font-weight:600;color:var(--plum);font-size:26px;letter-spacing:.2em;margin:2px 0 20px;}
 #nzjk .pf p{color:var(--sub);font-size:14.5px;margin-bottom:14px;}
 #nzjk .pf p.catch{font-family:"Noto Serif JP",serif;font-weight:600;color:var(--plum);font-size:19px;margin-bottom:16px;}
-#nzjk .pf ul{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);}
-#nzjk .pf li{font-size:13.5px;color:var(--plum);padding:3px 0 3px 16px;position:relative;}
-#nzjk .pf li:before{content:"";position:absolute;left:0;top:13px;width:6px;height:6px;background:var(--rose);}
+#nzjk .pf-side img{display:block;}
+#nzjk .pf-stats{margin-top:18px;border-top:1px solid var(--line);}
+#nzjk .pf-stats li{display:flex;align-items:baseline;gap:10px;padding:12px 2px;border-bottom:1px solid var(--line);}
+#nzjk .pf-stats b{font-family:"Noto Serif JP",serif;font-weight:600;font-size:24px;color:var(--plum);letter-spacing:.02em;white-space:nowrap;}
+#nzjk .pf-stats b small{font-size:12px;margin-left:2px;}
+#nzjk .pf-stats span{font-size:12.5px;color:var(--sub);line-height:1.5;}
+#nzjk .pf-badges{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 22px;}
+#nzjk .pf-badges span{font-size:12.5px;font-weight:600;color:var(--plum);background:var(--lavbg);border:1px solid var(--lav);border-radius:999px;padding:5px 14px;}
+#nzjk .pf-pillars{display:grid;gap:10px;margin:6px 0 22px;}
+#nzjk .pf-pillars div{display:grid;grid-template-columns:190px 1fr;gap:16px;align-items:start;background:var(--blush);border-left:3px solid var(--rose);padding:14px 18px;}
+#nzjk .pf-pillars h4{font-family:"Noto Serif JP",serif;font-weight:600;font-size:15px;color:var(--plum);line-height:1.6;}
+#nzjk .pf-pillars p{font-size:13px!important;margin:0!important;line-height:1.75;}
+#nzjk .pf ul.q{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);}
+#nzjk .pf ul.q li{font-size:13.5px;color:var(--plum);padding:3px 0 3px 16px;position:relative;}
+#nzjk .pf ul.q li:before{content:"";position:absolute;left:0;top:13px;width:6px;height:6px;background:var(--rose);}
 /* cta */
 #nzjk .cta{background:linear-gradient(110deg,#f6dde8,#e9e0f4);text-align:center;padding:88px 0;}
 #nzjk .cta p{color:var(--plum2);margin:16px auto 32px;}
@@ -271,6 +283,11 @@
   #nzjk .hero p{font-size:14.5px;}
   #nzjk .hero .btns .btn{width:100%;text-align:center;}
   #nzjk .worry .grid,#nzjk .concept .grid,#nzjk .pf{grid-template-columns:1fr;gap:32px;}
+  #nzjk .pf-side{max-width:420px;}
+  #nzjk .pf-stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:0;gap:8px;}
+  #nzjk .pf-stats li{flex-direction:column;align-items:flex-start;gap:2px;border:1px solid var(--line);padding:10px;}
+  #nzjk .pf-stats b{font-size:20px;}
+  #nzjk .pf-pillars div{grid-template-columns:1fr;gap:6px;}
   #nzjk .why3,#nzjk .feats{grid-template-columns:1fr;gap:20px;}
   #nzjk .msg{font-size:16px;padding:26px 20px;margin-top:44px;}
   #nzjk .sv{grid-template-columns:52px 1fr;gap:16px;padding:28px 0;}
@@ -592,17 +609,29 @@
   <section class="profile">
     <div class="wrap">
       <div class="pf">
-        <img loading="lazy" src="img/profile.jpg" alt="のぞみコンサルティング株式会社 代表取締役 中小企業診断士 廣野希">
+        <div class="pf-side">
+          <img loading="lazy" src="img/profile.jpg" alt="のぞみコンサルティング株式会社 代表取締役 中小企業診断士 廣野希">
+          <ul class="pf-stats">
+            <li><b>1,700<small>件以上</small></b><span>これまでの支援件数</span></li>
+            <li><b>1,000<small>人以上</small></b><span>女性の相談・セミナー受講</span></li>
+            <li><b>100<small>回以上</small></b><span>セミナー・研修の登壇</span></li>
+          </ul>
+        </div>
         <div>
           <div class="hd2" style="margin-bottom:24px"><span class="lbl">代表紹介</span></div>
           <div class="tagl">女性の視点を活かした新しい商品・サービス展開を支援する専門家</div><div class="role">のぞみコンサルティング株式会社 代表取締役／中小企業診断士</div>
           <div class="nm">廣野 希</div>
+          <div class="pf-badges"><span>中小企業診断士・MBA</span><span>東京都 女性活躍推進プロジェクト専門家</span><span>法政大学大学院 兼任教員</span></div>
           <p class="catch">話せば、次の一歩が見えてくる。</p>
           <p>経営者の想いに耳を傾け、対話を通じて、その会社ならではの強みや可能性を引き出すことを大切にしています。</p>
           <p>会社員時代は約9年間、法人営業・マーケティングに従事。3,000人を超える経営者との出会いを通じて、企業が抱えるさまざまな課題や成長の可能性に触れてきました。2018年に経営コンサルタントとして独立。</p>
-          <p>独立当初から、女性起業家向けシェアオフィスのインキュベーション・マネージャーや、TOKYO創業ステーション「女性起業ゼミ」の講師として、女性の視点を活かした商品・サービスづくりや事業の立ち上げを支援しています。現在は、東京都「女性の活躍推進に向けた職場環境改善プロジェクト」の専門家としても、中小企業の支援に携わっています。</p>
+          <div class="pf-pillars">
+            <div><h4>女性起業家・経営者の支援</h4><p>独立当初から、女性起業家向けシェアオフィスのインキュベーション・マネージャーや、TOKYO創業ステーション「女性起業ゼミ」の講師として、事業の立ち上げを支援。</p></div>
+            <div><h4>中小企業の女性活躍支援</h4><p>東京都「女性の活躍推進に向けた職場環境改善プロジェクト」の専門家として、中小企業を訪問し支援。</p></div>
+            <div><h4>事業開発・マーケティング</h4><p>法人営業・マーケティングの現場経験を活かし、女性の視点を取り入れた商品・サービスづくりと、事業計画づくりを支援。</p></div>
+          </div>
           <p>プライベートでは2児の母。仕事と子育てを両立してきた経験も、女性のお客さまに選ばれる商品・サービスづくりに活かしています。</p>
-          <ul>
+          <ul class="q">
             <li>中小企業診断士／経営管理修士（MBA）</li>
             <li>中小企業庁 認定経営革新等支援機関（ID：110013008210）</li>
             <li>東京都中小企業振興公社 TOKYO創業ステーション プランコンサルタント</li>
