@@ -23,3 +23,12 @@ article img{max-width:100%;height:auto;border-radius:6px}
 
 article ul.ref{font-size:13px;line-height:1.8;color:var(--sub)}
 article ul.ref a{color:var(--sub)}
+
+.pfbox{background:var(--lavbg);border-radius:6px;padding:28px;margin-top:56px;font-size:15px}
+.pfbox h2{font-family:"Noto Serif JP",serif;color:var(--plum);font-size:20px;margin:0 0 12px}
+.pfbox ul{padding-left:1.2em;margin:8px 0 0}
+.pfbox ul.stats{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px;margin:12px 0}
+.pfbox ul.stats b{display:block;color:var(--rose);font-size:20px}
+.rel{margin-top:48px;border-top:1px solid var(--line);padding-top:24px;font-size:15px}
+.rel p{font-weight:700;color:var(--plum);margin:0 0 8px}
+.rel ul{padding-left:1.2em;margin:0 0 12px}
