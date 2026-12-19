@@ -51,3 +51,24 @@ h1 .pf-kana{display:block;font-size:14px;color:var(--sub);font-family:"Noto Sans
 .pf-sns{text-align:center;font-size:14px;margin-top:24px}
 .author .au-links a{margin-right:16px}
 @media(max-width:560px){.pf-head{flex-direction:column;align-items:center}.pf-head img{width:160px}}
+.mn-lead{margin:8px 0 24px}
+.mn-toc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 40px}
+.mn-toc a{display:block;background:var(--lavbg);border-radius:6px;padding:12px 16px;text-decoration:none;color:var(--plum);font-size:14px;font-weight:700;line-height:1.6}
+.mn-toc a span{display:block;color:var(--rose);font-size:12px;letter-spacing:.1em}
+.mn{border-top:1px solid var(--line);padding:40px 0 8px}
+.mn-no{color:var(--rose);font-weight:700;letter-spacing:.15em;margin:0;font-size:13px}
+.mn h2{font-family:"Noto Serif JP",serif;color:var(--plum);font-size:22px;line-height:1.6;margin:4px 0 8px}
+.mn h3{color:var(--plum);font-size:16px;margin:24px 0 6px}
+.mn-price{display:inline-block;background:var(--rosel);color:var(--plum);font-weight:700;font-size:18px;padding:4px 16px;border-radius:4px;margin:4px 0 12px}
+.mn-price small{font-size:12px;font-weight:400}
+.mn-steps{padding-left:1.4em}
+.mn-steps li{margin-bottom:8px}
+.mn-steps b{display:block;color:var(--plum)}
+.mn-spec{display:grid;grid-template-columns:8em 1fr;gap:6px 16px;background:var(--lavbg);border-radius:6px;padding:16px 20px;font-size:14px;margin:20px 0 0}
+.mn-spec dt{font-weight:700;color:var(--plum)}
+.mn-spec dd{margin:0}
+.mn-note{font-size:14px;color:var(--sub)}
+.mn-tax{font-size:13px;color:var(--sub);border-top:1px solid var(--line);padding-top:16px;margin-top:32px}
+.mn-faq-h{font-family:"Noto Serif JP",serif;color:var(--plum);font-size:22px;margin:48px 0 8px}
+.mn-faq h3{color:var(--plum);font-size:16px;margin:20px 0 4px}
+@media(max-width:560px){.mn-toc{grid-template-columns:1fr}.mn-spec{grid-template-columns:1fr}}
