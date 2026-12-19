@@ -59,8 +59,10 @@ h1 .pf-kana{display:block;font-size:14px;color:var(--sub);font-family:"Noto Sans
 .mn-no{color:var(--rose);font-weight:700;letter-spacing:.15em;margin:0;font-size:13px}
 .mn h2{font-family:"Noto Serif JP",serif;color:var(--plum);font-size:22px;line-height:1.6;margin:4px 0 8px}
 .mn h3{color:var(--plum);font-size:16px;margin:24px 0 6px}
-.mn-price{display:inline-block;background:var(--rosel);color:var(--plum);font-weight:700;font-size:18px;padding:4px 16px;border-radius:4px;margin:4px 0 12px}
-.mn-price small{font-size:12px;font-weight:400}
+.mn-price{font-size:14px;color:var(--sub);margin:20px 0 0;padding-top:12px;border-top:1px dashed var(--line)}
+.mn-price b{color:var(--plum);margin-right:12px}
+.mn-price span{display:inline-block;margin-right:16px}
+.mn-price small{font-size:12px}
 .mn-steps{padding-left:1.4em}
 .mn-steps li{margin-bottom:8px}
 .mn-steps b{display:block;color:var(--plum)}
