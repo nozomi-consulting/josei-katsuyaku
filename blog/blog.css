@@ -42,3 +42,12 @@ article ul.ref a{color:var(--sub)}
 .author .au-cred{list-style:none;padding:0;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px}
 .author .au-cred li{background:#fff;border:1px solid var(--line);color:var(--plum);font-size:12px;padding:2px 10px;border-radius:20px;line-height:1.8}
 @media(max-width:560px){.author .au-cred{justify-content:center}}
+h1 .pf-kana{display:block;font-size:14px;color:var(--sub);font-family:"Noto Sans JP",sans-serif;font-weight:400;letter-spacing:.1em}
+.pf-head{display:flex;gap:28px;align-items:flex-start;margin:16px 0 8px}
+.pf-head img{width:180px;height:auto;border-radius:6px;flex-shrink:0}
+.pf-catch{font-family:"Noto Serif JP",serif;color:var(--plum);font-size:18px;line-height:1.7;margin:0 0 12px}
+.pf-titles{list-style:none;padding:0;margin:0;font-size:14px;line-height:1.9}
+.pf-titles li:before{content:"・";color:var(--rose)}
+.pf-sns{text-align:center;font-size:14px;margin-top:24px}
+.author .au-links a{margin-right:16px}
+@media(max-width:560px){.pf-head{flex-direction:column;align-items:center}.pf-head img{width:160px}}
