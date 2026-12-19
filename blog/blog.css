@@ -39,3 +39,6 @@ article ul.ref a{color:var(--sub)}
 .author .au-name{font-family:"Noto Serif JP",serif;color:var(--plum);font-size:20px;font-weight:600}
 .author .au-name span{display:block;font-family:"Noto Sans JP",sans-serif;font-size:12px;color:var(--sub);font-weight:400}
 @media(max-width:560px){.author{flex-direction:column;align-items:center;text-align:center}}
+.author .au-cred{list-style:none;padding:0;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px}
+.author .au-cred li{background:#fff;border:1px solid var(--line);color:var(--plum);font-size:12px;padding:2px 10px;border-radius:20px;line-height:1.8}
+@media(max-width:560px){.author .au-cred{justify-content:center}}
