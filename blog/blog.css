@@ -32,3 +32,10 @@ article ul.ref a{color:var(--sub)}
 .rel{margin-top:48px;border-top:1px solid var(--line);padding-top:24px;font-size:15px}
 .rel p{font-weight:700;color:var(--plum);margin:0 0 8px}
 .rel ul{padding-left:1.2em;margin:0 0 12px}
+.author{display:flex;gap:24px;align-items:flex-start;background:var(--lavbg);border-radius:6px;padding:28px;margin-top:56px;font-size:15px}
+.author img{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex-shrink:0}
+.author p{margin:0 0 8px}
+.author .au-role{color:var(--rose);font-size:12px;font-weight:700;letter-spacing:.1em;margin:0}
+.author .au-name{font-family:"Noto Serif JP",serif;color:var(--plum);font-size:20px;font-weight:600}
+.author .au-name span{display:block;font-family:"Noto Sans JP",sans-serif;font-size:12px;color:var(--sub);font-weight:400}
+@media(max-width:560px){.author{flex-direction:column;align-items:center;text-align:center}}
